@@ -1,0 +1,13 @@
+{
+  "name": "gym-project",
+  "version": "1.0.0",
+  "description": "Gym project with backend and frontend",
+  "scripts": {
+    "start": "npx concurrently \"npm run start-backend\" \"npm run start-frontend\"",
+    "start-backend": "npm start --prefix backend",
+    "start-frontend": "npm run dev --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
